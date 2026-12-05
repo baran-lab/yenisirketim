@@ -135,6 +135,7 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
   .ckbtns .ok{background:var(--em);color:#fff;border:0;border-radius:8px;padding:9px 20px;font-weight:700;cursor:pointer}
   .ckbtns .no{background:transparent;color:#c9d8e6;border:1px solid #ffffff44;border-radius:8px;padding:9px 20px;font-weight:600;cursor:pointer}
 </style>
+<link rel="stylesheet" href="/motion.css">
 </head>
 <body>
 
@@ -425,5 +426,6 @@ render();
 function ckSet(v){localStorage.setItem('yc_consent',v);document.getElementById('ckbar').classList.remove('on');if(v==='y'){gtag('consent','update',{analytics_storage:'granted'});}}
 if(!localStorage.getItem('yc_consent')){document.getElementById('ckbar').classList.add('on');}
 </script>
+<script src="/motion.js"></script>
 </body>
 </html>
