@@ -1,6 +1,6 @@
-# yenişirketim.com
+# yenisirketim.com
 
-Static marketing site for yenişirketim.com (TR/EN/ZH), consolidated into a single
+Static marketing site for yenisirketim.com (TR/EN/ZH), consolidated into a single
 repo and a single Vercel project on 2026-12-05.
 
 ## Background
