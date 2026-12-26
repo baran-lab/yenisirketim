@@ -1,6 +1,6 @@
-# yenişirketim.com
+# yenisirketim.com
 
-Static marketing site for yenişirketim.com (TR/EN/ZH), consolidated into a single
+Static marketing site for yenisirketim.com (TR/EN/ZH), consolidated into a single
 repo and a single Vercel project on 2026-12-05.
 
 ## Background
@@ -68,5 +68,4 @@ workflow):
    new deploy is confirmed healthy on all routes (they are no longer
    referenced by any rewrite).
 
-From then on, a normal `git commit` + `git push` deploys the site — the same
-pattern already used for monetics.com.tr and cpa4turkey.com.
+From then on, a normal `git commit` + `git push` deploys the site.

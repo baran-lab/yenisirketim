@@ -1,0 +1,26 @@
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:8px}
+.team-card{background:#fff;border:1px solid var(--line,#e3eaf1);border-radius:16px;padding:26px 18px 22px;text-align:center;box-shadow:0 10px 30px rgba(11,37,64,.06)}
+.team-card img{width:112px;height:112px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 14px;border:3px solid #e6f7f1}
+.team-card h3{font-size:18px;color:var(--navy,#0b2540);margin-bottom:4px}
+.team-card p{font-size:13.5px;color:var(--muted,#5b6b7c);margin:0}
+.trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.trust-row .t{background:var(--bg2,#f5f8fb);border:1px solid var(--line,#e3eaf1);border-radius:14px;padding:16px 14px;text-align:center}
+.trust-row .t b{display:block;color:var(--navy,#0b2540);font-size:14.5px;margin-bottom:4px}
+.trust-row .t span{font-size:13px;color:var(--muted,#5b6b7c)}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:920px;margin:28px auto 0;text-align:left}
+.offer-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:16px 16px 14px}
+.offer-card b{display:block;color:#3ed9a4;font-size:13px;letter-spacing:.2px;margin-bottom:4px}
+.offer-card strong{display:block;color:#fff;font-size:20px;line-height:1.25;margin-bottom:6px}
+.offer-card span{display:block;color:#b9c9da;font-size:12.5px;line-height:1.45}
+.launch{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 36px}
+.launch .lc{background:#fff;border:1px solid var(--line,#e3eaf1);border-radius:14px;padding:22px 20px;box-shadow:0 10px 30px rgba(11,37,64,.06)}
+.launch .lc b{display:block;color:var(--em-d,#0c8664);font-size:13px;margin-bottom:6px}
+.launch .lc strong{display:block;color:var(--navy,#0b2540);font-size:24px;margin-bottom:8px}
+.launch .lc p{font-size:13.5px;color:var(--muted,#5b6b7c);margin:0}
+.slogan{text-align:center;font-weight:700;color:var(--navy,#0b2540);margin:0 auto 28px;font-size:16px}
+@media(max-width:900px){
+  .team-grid,.offer-grid,.launch,.trust-row{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+  .team-grid,.offer-grid,.launch,.trust-row{grid-template-columns:1fr}
+}
