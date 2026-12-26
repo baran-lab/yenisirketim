@@ -52,9 +52,11 @@ variable or a shared config file, so changing it means editing each file.
 
 ## Deploying
 
-This is a pure static site — no build step. `vercel.json` sets
-`"trailingSlash": false`; Vercel's static file server handles directory
-index files (`/bilgi/` → `bilgi/index.html`) automatically.
+This is a pure static site. The Vercel project build command is
+`bash -x build.sh`, which stages the static files into `dist/`.
+`vercel.json` sets `"trailingSlash": false` and `"outputDirectory": "dist"`;
+Vercel's static file server handles directory index files
+(`/bilgi/` → `bilgi/index.html`) automatically.
 
 To go live with Git-based deploys (replacing the old manual-deploy
 workflow):
