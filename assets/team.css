@@ -18,6 +18,24 @@
 .launch .lc strong{display:block;color:var(--navy,#0b2540);font-size:24px;margin-bottom:8px}
 .launch .lc p{font-size:13.5px;color:var(--muted,#5b6b7c);margin:0}
 .slogan{text-align:center;font-weight:700;color:var(--navy,#0b2540);margin:0 auto 28px;font-size:16px}
+.offer-note,.form-only{max-width:920px;margin:16px auto 0;text-align:center;font-size:13.5px;line-height:1.5}
+.offer-note{color:#d7e6df}
+.form-only{color:var(--muted,#5b6b7c);background:#fff;border:1px solid var(--line,#e3eaf1);border-radius:12px;padding:14px 18px;margin:0 auto 28px}
+.mor{background:linear-gradient(160deg,#0b2540 55%,#123a63);color:#fff;border-radius:18px;padding:40px 34px}
+.mor h2,.mor h3{color:#fff}
+.mor p{color:#c9d8e6;max-width:760px}
+.mor .kicker{display:inline-block;background:#3ed9a4;color:#0b2540;font-size:12px;font-weight:800;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+.mor-points{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.mor-points .p{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:16px}
+.mor-points .p b{display:block;color:#3ed9a4;margin-bottom:6px;font-size:14px}
+.mor-points .p span{font-size:13.5px;color:#d7e6df}
+.mor .trust{margin-top:8px;font-size:14px;color:#e6f7f1}
+.mor-teaser{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid var(--line,#e3eaf1);border-radius:16px;padding:24px 26px;box-shadow:0 10px 30px rgba(11,37,64,.06)}
+.mor-teaser h3{margin-bottom:6px}
+.mor-teaser p{color:var(--muted,#5b6b7c);font-size:14.5px;max-width:720px;margin:0}
+@media(max-width:900px){
+  .mor-points{grid-template-columns:1fr}
+}
 @media(max-width:900px){
   .team-grid,.offer-grid,.launch,.trust-row{grid-template-columns:1fr 1fr}
 }

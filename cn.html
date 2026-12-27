@@ -38,14 +38,16 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
   .btn.ghost{background:transparent;border:1.5px solid #ffffff55;color:#fff}
   .btn.ghost:hover{border-color:#fff}
   header{background:var(--navy);position:sticky;top:0;z-index:50}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;color:#fff}
   .logo{font-size:19px;font-weight:800}
   .logo span{color:var(--em)}
   .logo small{display:block;font-size:10.5px;font-weight:500;color:#9fb3c8;letter-spacing:.4px}
-  .navlinks{display:flex;gap:26px;align-items:center;font-size:14.5px}
+  .navlinks{display:flex;gap:16px;align-items:center;font-size:14px}
+  .navlinks a{white-space:nowrap}
   .navlinks a:hover{color:var(--em)}
-  .navbtns{display:flex;gap:10px;align-items:center}
-  @media(max-width:900px){.navlinks{display:none}}
+  .navbtns{display:flex;gap:10px;align-items:center;flex-shrink:0}
+  .navbtns .btn{white-space:nowrap}
+  @media(max-width:980px){.navlinks{display:none}}
   .hero{background:linear-gradient(160deg,var(--navy) 55%,var(--navy2));color:#fff;padding:74px 0 84px;text-align:center}
   .chip{display:inline-block;background:#ffffff14;border:1px solid #ffffff2a;border-radius:30px;padding:7px 18px;font-size:13.5px;color:#cfe0ee;margin-bottom:24px}
   .hero h1{font-size:42px;line-height:1.2;font-weight:800}
@@ -58,6 +60,7 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
   .stat span{font-size:13px;color:#b9cad9}
   @media(max-width:760px){.hero h1{font-size:30px}.stats{grid-template-columns:repeat(2,1fr)}}
   section{padding:72px 0}
+  #mor{scroll-margin-top:90px}
   .sec-title{text-align:center;font-size:32px;color:var(--navy);font-weight:800;margin-bottom:10px}
   .sec-sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 44px;font-size:16px}
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
@@ -125,6 +128,7 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
     <a class="logo" href="/">yenisirketim<span>.com</span><small>土耳其 &amp; 英国公司服务平台</small></a>
     <nav class="navlinks">
       <a href="#how">办理流程</a>
+      <a href="#mor">本地商户</a>
       <a href="#team">团队</a>
       <a href="#pricing">价格</a>
       <a href="#faq">常见问题</a>
@@ -164,6 +168,23 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
       <div class="step"><b class="num">2</b><h3>文件与授权</h3><p>您提供护照复印件，并在土耳其领事馆办理授权委托书或加签海牙认证（Apostille）— 我们全程指导。</p></div>
       <div class="step"><b class="num">3</b><h3>我们完成注册</h3><p>贸易登记、税务登记、虚拟办公室（可选）、电子发票开通、银行开户对接 — 通常 1–2 周完成。</p></div>
       <div class="step"><b class="num">4</b><h3>公司运营与文件管理</h3><p>每月文件流转、增值税及各类申报协调、工资流程 — 全部通过客户面板以英语向您报告。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mor">
+  <div class="wrap">
+    <div class="mor">
+      <span class="kicker">本地 Merchant of Record · 由 Confero Teknoloji 运营</span>
+      <h2 class="sec-title" style="text-align:left;color:#fff">无需先注册公司，也可在土耳其开展业务</h2>
+      <p>想在土耳其举办活动、执行项目或试水市场，却暂不注册公司？Confero Teknoloji 可作为您的本地 Merchant of Record — 向参与者/客户开具土耳其电子发票，处理供应商发票增值税抵扣，并完成当地合规，且没有固定的公司主体开销。</p>
+      <div class="mor-points">
+        <div class="p"><b>土耳其电子发票</b><span>无需设立土耳其公司，即可向参与者与客户开具本地电子发票。</span></div>
+        <div class="p"><b>供应商发票增值税抵扣</b><span>处理本地供应商发票，使符合条件的增值税可在土耳其抵扣。</span></div>
+        <div class="p"><b>无固定主体开销</b><span>以项目或活动方式试水市场，本地合规由平台承接，无需承担常设公司成本。</span></div>
+      </div>
+      <p class="trust">受到来自美国、德国和瑞士的国际主办方与企业的信任。</p>
+      <p style="margin-top:18px"><a class="btn wa" id="waMor" href="#" target="_blank" rel="noopener">咨询 Merchant of Record</a></p>
     </div>
   </div>
 </section>
@@ -404,7 +425,7 @@ document.getElementById('shTg').addEventListener('click',e=>{
 });
 
 const waGeneric=wa('Hello! I would like information about starting a company in Türkiye. (via Chinese page)');
-['waNav','waHero','waFinal'].forEach(id=>document.getElementById(id).href=waGeneric);
+['waNav','waHero','waFinal','waMor'].forEach(id=>document.getElementById(id).href=waGeneric);
 document.getElementById('waCustom').href=wa('Hello! I have custom requirements for my company in Türkiye — can we discuss a tailored package? (via Chinese page)');
 render();
 

@@ -39,14 +39,16 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
   .btn.ghost:hover{border-color:#fff}
 
   header{background:var(--navy);position:sticky;top:0;z-index:50}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;color:#fff}
-  .logo{font-size:19px;font-weight:800}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;color:#fff}
+  .logo{font-size:19px;font-weight:800;flex-shrink:0}
   .logo span{color:var(--em)}
   .logo small{display:block;font-size:10.5px;font-weight:500;color:#9fb3c8;letter-spacing:.4px}
-  .navlinks{display:flex;gap:26px;align-items:center;font-size:14.5px}
+  .navlinks{display:flex;gap:14px;align-items:center;font-size:13.5px}
+  .navlinks a{white-space:nowrap}
   .navlinks a:hover{color:var(--em)}
-  .navbtns{display:flex;gap:10px;align-items:center}
-  @media(max-width:900px){.navlinks{display:none}}
+  .navbtns{display:flex;gap:10px;align-items:center;flex-shrink:0}
+  .navbtns .btn{white-space:nowrap}
+  @media(max-width:1100px){.navlinks{display:none}}
 
   .hero{background:linear-gradient(160deg,var(--navy) 55%,var(--navy2));color:#fff;padding:74px 0 84px;text-align:center}
   .chip{display:inline-block;background:#ffffff14;border:1px solid #ffffff2a;border-radius:30px;padding:7px 18px;font-size:13.5px;color:#cfe0ee;margin-bottom:24px}
@@ -61,6 +63,7 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
   @media(max-width:760px){.hero h1{font-size:32px}.stats{grid-template-columns:repeat(2,1fr)}}
 
   section{padding:72px 0}
+  #mor{scroll-margin-top:90px}
   .sec-title{text-align:center;font-size:32px;color:var(--navy);font-weight:800;margin-bottom:10px}
   .sec-sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 44px;font-size:16px}
 
@@ -144,6 +147,7 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
     <a class="logo" href="/">yenisirketim<span>.com</span><small>TR &amp; UK company platform</small></a>
     <nav class="navlinks">
       <a href="#how">How It Works</a>
+      <a href="#mor">MoR</a>
       <a href="#team">Team</a>
       <a href="#pricing">Pricing</a>
       <a href="#included">What's Included</a>
@@ -185,6 +189,23 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
       <div class="step"><b class="num">2</b><h3>Documents &amp; PoA</h3><p>You send passport copies and sign a power of attorney at a Turkish consulate or with an apostille — we guide you step by step.</p></div>
       <div class="step"><b class="num">3</b><h3>We incorporate</h3><p>Trade registry, tax office, optional virtual office, e-invoice setup and bank account introductions — typically 1–2 weeks.</p></div>
       <div class="step"><b class="num">4</b><h3>Company Operations &amp; Document Management</h3><p>Monthly document flow, VAT and tax filing coordination, payroll — all reported to you in English through your client dashboard.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mor">
+  <div class="wrap">
+    <div class="mor">
+      <span class="kicker">Local Merchant of Record · operated by Confero Teknoloji</span>
+      <h2 class="sec-title" style="text-align:left;color:#fff">Run in Türkiye without incorporating first</h2>
+      <p>Want to run an event, project, or test the Turkish market without incorporating a company in Türkiye? Confero Teknoloji acts as your Local Merchant of Record — handling Turkish e-invoicing to participants/clients, supplier invoice VAT offset, and local compliance with zero fixed entity overhead.</p>
+      <div class="mor-points">
+        <div class="p"><b>Turkish e-invoicing</b><span>Issue local e-fatura to participants and clients without opening a Turkish company.</span></div>
+        <div class="p"><b>Supplier invoice VAT offset</b><span>Local supplier invoices are processed so eligible VAT can be offset in Türkiye.</span></div>
+        <div class="p"><b>Zero fixed entity overhead</b><span>Test a project or event with local compliance handled, without a standing company cost base.</span></div>
+      </div>
+      <p class="trust">Trusted by international organisers and companies from the United States, Germany, and Switzerland.</p>
+      <p style="margin-top:18px"><a class="btn wa" id="waMor" href="#" target="_blank" rel="noopener">Ask about Merchant of Record</a></p>
     </div>
   </div>
 </section>
@@ -442,7 +463,7 @@ document.getElementById('shTg').addEventListener('click',e=>{
 });
 
 const waGeneric=wa('Hello! I would like information about starting a company in Türkiye.');
-['waNav','waHero','waFinal'].forEach(id=>document.getElementById(id).href=waGeneric);
+['waNav','waHero','waFinal','waMor'].forEach(id=>document.getElementById(id).href=waGeneric);
 document.getElementById('waCustom').href=wa('Hello! I have custom requirements for my company in Türkiye — can we discuss a tailored package?');
 render();
 
