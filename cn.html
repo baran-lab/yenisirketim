@@ -189,6 +189,26 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
   </div>
 </section>
 
+<section id="teknokent">
+  <div class="wrap">
+    <div class="svc">
+      <span class="kicker">差异化服务</span>
+      <h2 class="sec-title" style="text-align:left">科技园公司设立与流程顾问</h2>
+      <p class="lead">我们为本地及外资软件/科技公司提供经过验证的端到端经验，覆盖科技园选择、项目申请、人员登记与月度报告。</p>
+      <div class="svc-grid">
+        <div class="item"><b>选择合适的科技园</b><span>根据业务、项目类型与团队结构进行评估。</span></div>
+        <div class="item"><b>项目申请文件</b><span>准备、提交申请材料，并跟踪受理过程。</span></div>
+        <div class="item"><b>开发者证书与信息人员登记</b><span>准备技术人员文件并跟踪登记流程。</span></div>
+        <div class="item"><b>科技园月度报告</b><span>跟踪期内流程并完成月度科技园报告。</span></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" id="waTeknokent" href="#" target="_blank" rel="noopener">通过 WhatsApp 预评估 / 询价</a>
+        <span class="phone">+90 533 601 73 34</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="pricing" style="background:var(--bg)">
   <div class="wrap">
     <h2 class="sec-title">注册后运营与合规平台</h2>
@@ -426,6 +446,7 @@ document.getElementById('shTg').addEventListener('click',e=>{
 
 const waGeneric=wa('Hello! I would like information about starting a company in Türkiye. (via Chinese page)');
 ['waNav','waHero','waFinal','waMor'].forEach(id=>document.getElementById(id).href=waGeneric);
+document.getElementById('waTeknokent').href=wa('Hello! I would like a pre-assessment / quote for technopark company formation and process advisory. (via Chinese page)');
 document.getElementById('waCustom').href=wa('Hello! I have custom requirements for my company in Türkiye — can we discuss a tailored package? (via Chinese page)');
 render();
 

@@ -258,6 +258,37 @@ if(localStorage.getItem('yc_consent') === 'y'){
   <div class="exgrid" id="extras"></div>
 </div></section>
 
+<section id="teknokent"><div class="wrap">
+  <div class="svc">
+    <span class="kicker">Farklılaştırıcı hizmet</span>
+    <h2>Teknokent Şirket Kuruluşu ve Süreç Danışmanlığı</h2>
+    <p class="lead">Yerli ve yabancı yazılım/teknoloji şirketleriyle kanıtlanmış uçtan uca deneyim. Doğru teknokent seçiminden aylık raporlamaya kadar süreci tek yerden yürütürüz.</p>
+    <div class="svc-grid">
+      <div class="item"><b>Doğru teknokent seçimi</b><span>Faaliyet alanı, proje tipi ve ekip yapınıza uygun teknokent değerlendirmesi.</span></div>
+      <div class="item"><b>Proje başvuru dosyası hazırlanması, sunumu ve kabul süreci takibi</b><span>Başvuru dosyası hazırlanır, sunulur ve kabul süreci takip edilir.</span></div>
+      <div class="item"><b>Yazılımcı sertifikaları ve bilişim personeli kayıtları</b><span>Personel belgelerinin hazırlanması ve kayıt süreçlerinin takibi.</span></div>
+      <div class="item"><b>Aylık teknokent raporlamaları ve dönem içi süreç takibi</b><span>Aylık raporlamalar ve dönem içindeki teknokent süreçleri takip edilir.</span></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn" id="waTeknokent" href="#" target="_blank" rel="noopener">WhatsApp ile ön değerlendirme / teklif</a>
+      <span class="phone">+90 533 601 73 34</span>
+    </div>
+  </div>
+</section>
+
+<section id="eihracat" style="padding-top:0"><div class="wrap">
+  <div class="svc">
+    <span class="kicker">E-ihracat</span>
+    <h2>Etsy, Shopify &amp; Amazon Mağaza Açılış Desteği</h2>
+    <p class="lead">Şirket kuruluşuna ek olarak Etsy, Shopify ve Amazon gibi yurtdışı pazar yerlerinde mağaza açılışı, ödeme altyapısı ve faturalandırma akışı için kurulum rehberliği ve süreç desteği sunuyoruz.</p>
+    <p class="svc-note">Bu hizmet platform onayı garantisi değildir. Başvuru, evrak ve süreç rehberliği olarak konumlanır; nihai onay ilgili pazar yerinin kendi değerlendirmesine bağlıdır.</p>
+    <div class="cta-row">
+      <a class="btn" id="waEexport" href="#" target="_blank" rel="noopener">WhatsApp ile süreç desteği alın</a>
+      <span class="phone">+90 533 601 73 34</span>
+    </div>
+  </div>
+</section>
+
 <section id="uk" class="uk"><div class="wrap">
   <div class="center"><span class="ukflag">🇬🇧 United Kingdom</span></div>
   <h2 class="center" data-i18n="uk_title">İngiltere'de Şirket Kurun</h2>
@@ -501,6 +532,8 @@ function render(){
     `<details class="faqi"><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
   document.querySelectorAll('.wa-cta').forEach(el=>el.href=wa(t.wa_gen));
   document.getElementById('watop').href=wa(t.wa_gen);
+  document.getElementById('waTeknokent').href=wa('Merhaba! yenisirketim.com üzerinden yazıyorum. Teknokent şirket kuruluşu ve süreç danışmanlığı için ön değerlendirme / teklif almak istiyorum.');
+  document.getElementById('waEexport').href=wa('Merhaba! yenisirketim.com üzerinden yazıyorum. Etsy, Shopify ve Amazon mağaza açılış desteği hakkında bilgi almak istiyorum.');
 }
 function setType(c){ctype=c;render();}
 function setBilling(b){billing=b;render();}

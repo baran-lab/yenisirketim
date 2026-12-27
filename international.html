@@ -210,6 +210,36 @@ if(localStorage.getItem('yc_consent')==='y'){gtag('consent','update',{analytics_
   </div>
 </section>
 
+<section id="teknokent">
+  <div class="wrap">
+    <div class="svc">
+      <span class="kicker">Differentiating service</span>
+      <h2 class="sec-title" style="text-align:left">Technopark company formation and process advisory</h2>
+      <p class="lead">Proven end-to-end experience with local and foreign software and technology companies. We coordinate the full path from technopark selection through monthly reporting.</p>
+      <div class="svc-grid">
+        <div class="item"><b>Choosing the right technopark</b><span>Assessment based on activity, project type and team structure.</span></div>
+        <div class="item"><b>Project application file</b><span>Preparation, presentation and follow-up of the acceptance process.</span></div>
+        <div class="item"><b>Developer certificates and IT staff records</b><span>Document preparation and registration follow-up for technical staff.</span></div>
+        <div class="item"><b>Monthly technopark reporting</b><span>In-period process tracking and monthly technopark reports.</span></div>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" id="waTeknokent" href="#" target="_blank" rel="noopener">WhatsApp pre-assessment / quote</a>
+        <span class="phone">+90 533 601 73 34</span>
+      </div>
+    </div>
+    <div class="svc">
+      <span class="kicker">E-export</span>
+      <h3>Etsy, Shopify &amp; Amazon store setup support</h3>
+      <p class="lead">Alongside company formation, we provide setup guidance and process support for opening stores on overseas marketplaces such as Etsy, Shopify and Amazon, including payment setup and invoicing flow.</p>
+      <p class="svc-note">This is not a platform-approval guarantee. We guide the application, documents and process; the marketplace makes the final decision.</p>
+      <div class="cta-row">
+        <a class="btn primary" id="waEexport" href="#" target="_blank" rel="noopener">Ask about store setup support</a>
+        <span class="phone">+90 533 601 73 34</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="pricing" style="background:var(--bg)">
   <div class="wrap">
     <h2 class="sec-title">Post-Incorporation Operations &amp; Compliance Platform</h2>
@@ -464,6 +494,8 @@ document.getElementById('shTg').addEventListener('click',e=>{
 
 const waGeneric=wa('Hello! I would like information about starting a company in Türkiye.');
 ['waNav','waHero','waFinal','waMor'].forEach(id=>document.getElementById(id).href=waGeneric);
+document.getElementById('waTeknokent').href=wa('Hello! I would like a pre-assessment / quote for technopark company formation and process advisory.');
+document.getElementById('waEexport').href=wa('Hello! I would like guidance on Etsy, Shopify and Amazon store setup support.');
 document.getElementById('waCustom').href=wa('Hello! I have custom requirements for my company in Türkiye — can we discuss a tailored package?');
 render();
 
