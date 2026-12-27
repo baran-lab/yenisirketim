@@ -1,6 +1,6 @@
-# yenişirketim.com
+# yenisirketim.com
 
-Static marketing site for yenişirketim.com (TR/EN/ZH), consolidated into a single
+Static marketing site for yenisirketim.com (TR/EN/ZH), consolidated into a single
 repo and a single Vercel project on 2026-12-05.
 
 ## Background
@@ -52,9 +52,11 @@ variable or a shared config file, so changing it means editing each file.
 
 ## Deploying
 
-This is a pure static site — no build step. `vercel.json` sets
-`"trailingSlash": false`; Vercel's static file server handles directory
-index files (`/bilgi/` → `bilgi/index.html`) automatically.
+This is a pure static site. The Vercel project build command is
+`bash -x build.sh`, which stages the static files into `dist/`.
+`vercel.json` sets `"trailingSlash": false` and `"outputDirectory": "dist"`;
+Vercel's static file server handles directory index files
+(`/bilgi/` → `bilgi/index.html`) automatically.
 
 To go live with Git-based deploys (replacing the old manual-deploy
 workflow):
@@ -68,5 +70,4 @@ workflow):
    new deploy is confirmed healthy on all routes (they are no longer
    referenced by any rewrite).
 
-From then on, a normal `git commit` + `git push` deploys the site — the same
-pattern already used for monetics.com.tr and cpa4turkey.com.
+From then on, a normal `git commit` + `git push` deploys the site.
